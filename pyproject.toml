@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vl-graph"
+version = "0.1.0"
+description = "Vega-Lite analysis and co-occurrence graph builder for VisAuto."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "vis-action-contracts @ git+https://github.com/vis-autocomplete/contracts.git@v0.1.0",
+  "openai>=1.0.0",
+  "pydantic>=2.0.0",
+  "python-dateutil>=2.8.0",
+  "PyYAML>=6.0.0",
+  "requests>=2.31.0",
+]
+
+[project.scripts]
+vl-graph = "vl_graph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vl_graph*"]
+
+[tool.setuptools.package-data]
+vl_graph = [
+  "inspector/*.json",
+  "inspector/*.yaml",
+  "inspector/public/*.html",
+  "inspector/public/*.css",
+  "inspector/public/*.js",
+  "inspector/public/*.json",
+]

@@ -1,0 +1,119 @@
+# Optional manual overrides for graph node display text.
+# Key = canonical node id, value = either a plain description string
+# or an object with `display_name` and `description`.
+
+encode.map.position.x:
+  display_name: "Encoding Position: X"
+  description: "Maps data to the x-position channel and controls horizontal placement order, chronology, and category sequence."
+
+encode.map.position.y:
+  display_name: "Encoding Position: Y"
+  description: "Maps data to the y-position channel and controls vertical placement for value comparison and ranking."
+
+guide.configure.axis.x:
+  display_name: "Guide Axis Configure: X"
+  description: "Configures x-axis ticks, labels, title, and formatting. It clarifies scale interpretation without moving mark positions."
+
+guide.configure.axis.y:
+  display_name: "Guide Axis Configure: Y"
+  description: "Configures y-axis ticks, labels, title, and formatting to improve reading accuracy and comparison confidence."
+
+guide.configure.axis.x.tick_count:
+  display_name: "Guide Axis Property: X / Tick Count"
+  description: "Configures the x-axis tick-count setting as a fine-grained guide style action."
+
+guide.configure.title.font_size:
+  display_name: "Guide Title Default Property: Font Size"
+  description: "Configures the default title font-size in config.title."
+
+guide.add.title.subtitle:
+  display_name: "Guide Title Property: Subtitle"
+  description: "Adds or updates subtitle text as a property-level chart-title action."
+
+scale.configure.x:
+  display_name: "Scale Configure: X"
+  description: "Configures x-scale behavior (type, domain, range, clamping, and axis-value transform defaults)."
+
+scale.configure.color:
+  display_name: "Scale Configure: Color"
+  description: "Configures color-scale behavior (scheme/interpolation/domain) for categorical or sequential encoding."
+
+scale.configure.resolve:
+  display_name: "Scale Configure: Resolve"
+  description: "Configures shared vs independent scale resolution across composed views."
+
+mark.configure.bar.paint:
+  display_name: "Mark Property: Bar / Paint"
+  description: "Configures bar paint defaults (fill/stroke/color/opacity) via config.bar."
+
+style.configure.guide_label.fill:
+  display_name: "Style Property: Guide Label / Fill"
+  description: "Configures named style fill for guide labels in config.style."
+
+mark.add.bar:
+  display_name: "Mark Action: Add Bar"
+  description: "Adds a bar mark for direct quantitative comparison across categories."
+
+mark.add.boxplot:
+  display_name: "Mark Action: Add Boxplot"
+  description: "Adds a boxplot mark for quartile summary, median, whiskers, and outlier-aware distribution overview."
+
+mark.add.circle:
+  display_name: "Mark Action: Add Circle"
+  description: "Adds a circle mark for point-like observations with explicit circular glyph semantics."
+
+mark.add.errorband:
+  display_name: "Mark Action: Add Errorband"
+  description: "Adds an errorband mark to show uncertainty envelopes around trend estimates."
+
+mark.add.errorbar:
+  display_name: "Mark Action: Add Errorbar"
+  description: "Adds an errorbar mark to show interval uncertainty around central estimates."
+
+mark.add.geoshape:
+  display_name: "Mark Action: Add Geoshape"
+  description: "Adds a geoshape mark for geographic regions, boundaries, and map features."
+
+mark.add.rect:
+  display_name: "Mark Action: Add Rect"
+  description: "Adds a rectangle mark for heatmaps, binned matrices, and raster-like layouts."
+
+mark.add.rule:
+  display_name: "Mark Action: Add Rule"
+  description: "Adds a rule mark for thresholds, baselines, and reference boundaries."
+
+mark.add.tick:
+  display_name: "Mark Action: Add Tick"
+  description: "Adds a tick mark for compact distribution and ranking views."
+
+mark.add.trail:
+  display_name: "Mark Action: Add Trail"
+  description: "Adds a trail mark for path-like sequences where stroke width can encode magnitude."
+
+mark.add.arc:
+  display_name: "Mark Action: Add Arc"
+  description: "Adds an arc mark for pie/donut and radial segment compositions."
+
+mark.add.area:
+  display_name: "Mark Action: Add Area"
+  description: "Adds an area mark to emphasize magnitude envelopes over ordered domains."
+
+mark.add.line:
+  display_name: "Mark Action: Add Line"
+  description: "Adds a line mark for trends, continuity, and ordered trajectories."
+
+mark.add.point:
+  display_name: "Mark Action: Add Point"
+  description: "Adds a point mark for individual observations and scatter relationships."
+
+mark.add.square:
+  display_name: "Mark Action: Add Square"
+  description: "Adds a square mark for point-like observations with square glyph geometry."
+
+mark.add.text:
+  display_name: "Mark Action: Add Text"
+  description: "Adds a text mark for direct labels and value annotations."
+
+mark.add.image:
+  display_name: "Mark Action: Add Image"
+  description: "Adds an image mark for iconographic or raster glyph placement."

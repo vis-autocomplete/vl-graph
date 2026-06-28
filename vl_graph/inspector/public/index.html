@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chart Element Dependency Graph</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">VIS ANALYZER</p>
+          <h1>Directed Dependency Graph</h1>
+          <p id="metaText" class="meta">Loading graph data...</p>
+        </div>
+        <button id="refreshBtn" class="primary-btn" type="button">Refresh Data</button>
+      </header>
+
+      <section class="run-summary-card" aria-label="Run summary">
+        <article class="summary-item">
+          <p class="summary-label">Reports</p>
+          <p id="runReportsValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">LLM Success</p>
+          <p id="runLlmValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">Graph Size</p>
+          <p id="runGraphSizeValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">Chart Range</p>
+          <p id="runRangeValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item summary-wide">
+          <p class="summary-label">Coverage</p>
+          <p id="runCoverageText" class="summary-detail">Loading run summary...</p>
+        </article>
+      </section>
+
+      <section class="results-summary-card" aria-label="Batch results">
+        <article class="summary-item">
+          <p class="summary-label">Result Rows</p>
+          <p id="resultRowsValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">Unique Charts</p>
+          <p id="resultChartsValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">LLM Success</p>
+          <p id="resultSuccessValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item">
+          <p class="summary-label">Avg Calls</p>
+          <p id="resultCallsValue" class="summary-value">-</p>
+        </article>
+        <article class="summary-item summary-wide">
+          <p class="summary-label">Call Distribution</p>
+          <p id="resultCallsDistText" class="summary-detail">Loading results summary...</p>
+        </article>
+        <article class="summary-item summary-wide">
+          <p class="summary-label">Recent Results</p>
+          <ul id="resultRecentList" class="result-recent-list">
+            <li class="result-recent-item muted">Loading latest rows...</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="controls-card">
+        <div class="control-item">
+          <label for="topNInput">Top N nodes</label>
+          <input id="topNInput" type="number" min="1" step="1" value="120" />
+        </div>
+        <div class="control-item">
+          <label for="labelToggle">Show labels</label>
+          <input id="labelToggle" type="checkbox" checked />
+        </div>
+        <div class="control-item">
+          <label for="opacityInput">Min edge opacity</label>
+          <input id="opacityInput" type="range" min="0.02" max="0.5" step="0.01" value="0.08" />
+        </div>
+        <div class="control-item">
+          <label for="clearSelectionBtn">Selection</label>
+          <button id="clearSelectionBtn" class="secondary-btn" type="button">Clear Selection</button>
+        </div>
+        <div class="control-item grow">
+          <p id="statsText" class="stats">No graph rendered yet.</p>
+        </div>
+      </section>
+
+      <section id="graphCard" class="graph-card">
+        <canvas id="graphCanvas" aria-label="Directed dependency graph"></canvas>
+        <div id="hoverTooltip" class="hover-tooltip hidden"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
